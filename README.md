@@ -25,7 +25,7 @@
 🔃 - Pull requests: 387
 🏮 - Issues: 34
 🐲 - Repositories contributed to: 41
-🍃 - Commits made: 1569
+🍃 - Commits made: 1573
 📝 - Gists: 2
 ```
 
@@ -33,7 +33,7 @@
 ```text
 🏆 - Longest commit streak: 18 days
 💖 - Most liked repo: XashInjector with 10 stars
-📅 - 5 years and 4 months on GitHub
+📅 - 5 years and 5 months on GitHub
 🌴 - Weekend commits ratio: 30%
 🌪️ - Commit storm day: 5/30/2023 with 35 commits
 📊 - Average commits per repo: 38
@@ -44,8 +44,8 @@
 Assembly  : #........................ 4%
 C         : #########................ 35%
 C++       : ########................. 33%
-Haskell   : ###...................... 13%
-TypeScript: ####..................... 15%
+Haskell   : ###...................... 12%
+TypeScript: ####..................... 16%
 ```
 🌉 Working hours stats
 ```text
